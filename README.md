@@ -47,8 +47,8 @@ This rule is a starting point; restrict each collection to an appropriate role b
 
 ## GitHub Pages
 
-The public site is published from the root of the `master` branch:
+The public site is published from the `gh-pages` branch:
 
 - [Chemical Library System](https://ncssigcar.github.io/chemical-library-system/)
 
-Push changes to `master` to publish them with GitHub Pages.
+After changing files on `master`, copy `index.html` and commit it to `gh-pages`, then push that branch.
