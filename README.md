@@ -16,8 +16,8 @@ The password is intentionally hard-coded. It provides only a UI-level restrictio
 1. Open Firebase Console and create a project.
 2. Enable **Firestore Database** in production or test mode.
 3. Register a Web app and copy its Firebase configuration.
-4. In `index.html`, replace the empty `firebaseConfig` values.
-5. Change `const DEMO=true` to `const DEMO=false`.
+4. In `index.html`, replace `firebaseConfig` with the web configuration for your project.
+5. Set `const DEMO=false` to connect to Firebase, or `true` to use local demo data.
 6. Deploy the updated files to GitHub Pages.
 
 ### Firestore collections
